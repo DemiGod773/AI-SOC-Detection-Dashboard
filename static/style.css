@@ -1,0 +1,97 @@
+body {
+    background-color: #000000;
+    color: #00ff41; /* neon green */
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    margin-top: 20px;
+    font-size: 32px;
+    color: #00ff41;
+    text-shadow: 0 0 10px #00ff41;
+}
+
+.status {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #00ff41;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+/* Panels (yellow highlight boxes) */
+.panel {
+    background: #111111;
+    border: 2px solid #ffcc00; /* yellow border */
+    padding: 20px;
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.4);
+}
+
+h2 {
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    color: #ffcc00;
+    text-transform: uppercase;
+    border-bottom: 2px solid #ffcc00;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #00ff41;
+}
+
+tr:hover {
+    background-color: rgba(0, 255, 65, 0.1);
+}
+
+/* Threat colors */
+.low {
+    color: #00ff41;
+}
+
+.medium {
+    color: orange;
+}
+
+.high {
+    color: red;
+}
+
+.critical {
+    color: purple;
+}
+
+/* Blinking alert */
+.blink {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        background-color: rgba(255, 0, 0, 0.2);
+    }
+}
+
+/* Top attackers list */
+#attackers p {
+    margin: 5px 0;
+    color: #00ff41;
+}

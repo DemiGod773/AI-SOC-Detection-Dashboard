@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SOC Dashboard</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="/static/script.js"></script>
+</head>
+
+<body onload="init()">
+
+    <h1>🛡️ Cybersecurity SOC Dashboard</h1>
+    <p class="status">🟢 System Running</p>
+
+    <!-- 🔊 ALERT SOUND -->
+    <audio id="alertSound" src="/static/alert.mp3"></audio>
+
+    <div class="container">
+
+        <div class="panel">
+            <h2>🚨 Threat Logs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Source IP</th>
+                        <th>Requests</th>
+                        <th>Threat</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+                <tbody id="alerts"></tbody>
+            </table>
+        </div>
+
+        <div class="panel">
+            <h2>🔥 Top Attackers</h2>
+            <div id="attackers"></div>
+
+            <h2>📊 Traffic Graph</h2>
+            <canvas id="chart"></canvas>
+        </div>
+
+    </div>
+
+</body>
+</html>

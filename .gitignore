@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+events.json
+access_log.txt
+*.mp3
+*.png
+access_log.txt
